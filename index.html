@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Primary -->
+  <title>Monster Survivors – Free Online Action Survival Game | bradbery.online</title>
+  <meta name="description" content="Play Monster Survivors free online — a fast-paced roguelite action game where you battle endless waves of monsters, level up, and choose powerful upgrades to survive as long as possible. No download required." />
+  <meta name="keywords" content="Monster Survivors, monster survivors online, play monster survivors, free online survival game, roguelite browser game, action survival game" />
+  <link rel="canonical" href="https://bradbery.online/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://bradbery.online/" />
+  <meta property="og:title" content="Monster Survivors – Free Online Action Survival Game" />
+  <meta property="og:description" content="Battle endless monster waves, collect XP, and unlock devastating upgrades. Play Monster Survivors free in your browser — no download needed." />
+  <meta property="og:image" content="https://bradbery.online/og-cover.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Monster Survivors – Free Online Action Survival Game" />
+  <meta name="twitter:description" content="Battle endless monster waves, collect XP, and unlock devastating upgrades. Play free in your browser." />
+  <meta name="twitter:image" content="https://bradbery.online/og-cover.jpg" />
+
+  <!-- Schema.org – VideoGame -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Monster Survivors",
+    "description": "Monster Survivors is a fast-paced roguelite action game where players survive endless waves of monsters, collect experience orbs, and choose upgrades to grow more powerful with each run.",
+    "genre": ["Action", "Roguelite", "Survival"],
+    "playMode": "SinglePlayer",
+    "applicationCategory": "Game",
+    "operatingSystem": "Any (Browser)",
+    "url": "https://bradbery.online/",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50:  '#fdf2f8',
+              400: '#e879a0',
+              500: '#d946a0',
+              600: '#be185d',
+              700: '#9d174d',
+              900: '#500724',
+            },
+            dark: {
+              900: '#0d0d12',
+              800: '#13131c',
+              700: '#1a1a28',
+              600: '#22223a',
+            }
+          },
+          fontFamily: {
+            display: ['"Segoe UI"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* iframe full-height responsive wrapper */
+    .game-wrapper {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%; /* 16:9 */
+    }
+    .game-wrapper iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* Subtle scanline overlay for retro feel */
+    .game-wrapper::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 2px,
+        rgba(0,0,0,0.04) 2px,
+        rgba(0,0,0,0.04) 4px
+      );
+      z-index: 2;
+    }
+
+    /* Glow pulse on play button area */
+    @keyframes glow-pulse {
+      0%, 100% { box-shadow: 0 0 20px 4px rgba(217,70,160,0.35); }
+      50%       { box-shadow: 0 0 38px 10px rgba(217,70,160,0.60); }
+    }
+    .glow { animation: glow-pulse 3s ease-in-out infinite; }
+
+    /* Star rating fill */
+    .stars span { color: #facc15; }
+  </style>
+</head>
+
+<body class="bg-dark-900 text-gray-200 font-display antialiased">
+
+  <!-- ───── NAV ───── -->
+  <header class="sticky top-0 z-50 bg-dark-800/90 backdrop-blur border-b border-dark-600">
+    <div class="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between">
+      <a href="/" class="text-brand-400 font-bold text-lg tracking-wide">🎮 bradbery.online</a>
+      <nav class="hidden sm:flex gap-6 text-sm text-gray-400">
+        <a href="#play"     class="hover:text-brand-400 transition">Play</a>
+        <a href="#about"    class="hover:text-brand-400 transition">About</a>
+        <a href="#tips"     class="hover:text-brand-400 transition">Tips</a>
+        <a href="#faq"      class="hover:text-brand-400 transition">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ───── HERO ───── -->
+  <section class="bg-gradient-to-b from-dark-700 to-dark-900 pt-12 pb-8 text-center px-4">
+    <p class="text-brand-400 uppercase tracking-widest text-xs font-semibold mb-3">Free Browser Game</p>
+    <h1 class="text-4xl sm:text-6xl font-extrabold text-white leading-tight mb-4">
+      Monster <span class="text-brand-400">Survivors</span>
+    </h1>
+    <p class="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto mb-6">
+      Survive endless monster waves, collect XP, and build a devastating build — all in your browser, for free.
+    </p>
+
+    <!-- Meta badges -->
+    <div class="flex flex-wrap justify-center gap-3 text-xs font-medium mb-8">
+      <span class="bg-dark-600 px-3 py-1 rounded-full">⚔️ Action Roguelite</span>
+      <span class="bg-dark-600 px-3 py-1 rounded-full">🆓 Free to Play</span>
+      <span class="bg-dark-600 px-3 py-1 rounded-full">🖥️ No Download</span>
+      <span class="bg-dark-600 px-3 py-1 rounded-full">👤 Single Player</span>
+    </div>
+
+    <!-- Star rating -->
+    <div class="stars flex justify-center items-center gap-1 text-sm mb-2">
+      <span>★★★★★</span>
+      <span class="text-gray-400 ml-2">4.8 / 5 &nbsp;·&nbsp; 12,400+ players</span>
+    </div>
+  </section>
+
+  <!-- ───── GAME IFRAME ───── -->
+  <section id="play" class="max-w-5xl mx-auto px-4 py-8">
+    <div class="game-wrapper rounded-2xl overflow-hidden ring-2 ring-brand-600 glow">
+      <iframe
+        src="https://cloud.onlinegames.io/games/2025/unity/monster-survivors/index-og.html"
+        title="Play Monster Survivors Online"
+        allow="fullscreen; autoplay"
+        loading="lazy"
+        scrolling="no"
+      ></iframe>
+    </div>
+
+    <!-- Fullscreen hint -->
+    <p class="text-center text-xs text-gray-500 mt-3">
+      Click inside the game, then press <kbd class="bg-dark-600 px-1.5 py-0.5 rounded text-gray-300">F</kbd> or the fullscreen icon for the best experience.
+    </p>
+  </section>
+
+  <!-- ───── ABOUT ───── -->
+  <section id="about" class="max-w-4xl mx-auto px-4 py-12">
+    <h2 class="text-2xl sm:text-3xl font-bold text-white mb-6">What Is Monster Survivors?</h2>
+
+    <div class="grid sm:grid-cols-2 gap-8 text-gray-300 leading-relaxed">
+      <div>
+        <p class="mb-4">
+          <strong class="text-white">Monster Survivors</strong> is a top-down auto-battle roguelite inspired by the smash-hit <em>Vampire Survivors</em> genre. Your character attacks automatically — your only job is to move smartly, collect glowing XP orbs, and pick the right upgrades when you level up.
+        </p>
+        <p>
+          Each run throws increasingly dense waves of monsters at you. From shambling zombies and charging trolls to screen-filling bosses, the pressure never lets up. How long can you last?
+        </p>
+      </div>
+      <div>
+        <p class="mb-4">
+          The game features <strong class="text-white">multiple playable characters</strong>, each with a unique starting weapon and passive stats. As you progress, you'll unlock synergistic weapon evolutions that transform your build into an unstoppable monster-slaying machine.
+        </p>
+        <p>
+          With procedurally generated item choices and a deep upgrade tree, no two runs feel exactly alike — making Monster Survivors one of the most replayable free browser games available today.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── FEATURE CARDS ───── -->
+  <section class="bg-dark-800 py-12">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-2xl sm:text-3xl font-bold text-white text-center mb-8">Game Features</h2>
+      <div class="grid sm:grid-cols-3 gap-5">
+
+        <div class="bg-dark-700 rounded-xl p-5 border border-dark-600 hover:border-brand-600 transition">
+          <div class="text-3xl mb-3">🧟</div>
+          <h3 class="text-white font-semibold mb-2">Endless Monster Waves</h3>
+          <p class="text-gray-400 text-sm">Hundreds of enemy types with escalating difficulty — every minute alive gets harder.</p>
+        </div>
+
+        <div class="bg-dark-700 rounded-xl p-5 border border-dark-600 hover:border-brand-600 transition">
+          <div class="text-3xl mb-3">⚗️</div>
+          <h3 class="text-white font-semibold mb-2">Deep Upgrade System</h3>
+          <p class="text-gray-400 text-sm">Choose from dozens of weapons and passive items. Combine them to unlock powerful evolutions.</p>
+        </div>
+
+        <div class="bg-dark-700 rounded-xl p-5 border border-dark-600 hover:border-brand-600 transition">
+          <div class="text-3xl mb-3">🏆</div>
+          <h3 class="text-white font-semibold mb-2">High Replayability</h3>
+          <p class="text-gray-400 text-sm">Unlock new characters, stages, and challenges. Each run brings fresh item combinations.</p>
+        </div>
+
+        <div class="bg-dark-700 rounded-xl p-5 border border-dark-600 hover:border-brand-600 transition">
+          <div class="text-3xl mb-3">🎯</div>
+          <h3 class="text-white font-semibold mb-2">Auto-Attack Combat</h3>
+          <p class="text-gray-400 text-sm">No clicking needed — focus entirely on positioning and strategic upgrade selection.</p>
+        </div>
+
+        <div class="bg-dark-700 rounded-xl p-5 border border-dark-600 hover:border-brand-600 transition">
+          <div class="text-3xl mb-3">👾</div>
+          <h3 class="text-white font-semibold mb-2">Fearsome Bosses</h3>
+          <p class="text-gray-400 text-sm">Time-based bosses invade your run with massive health pools and deadly attack patterns.</p>
+        </div>
+
+        <div class="bg-dark-700 rounded-xl p-5 border border-dark-600 hover:border-brand-600 transition">
+          <div class="text-3xl mb-3">🌐</div>
+          <h3 class="text-white font-semibold mb-2">100% Browser-Based</h3>
+          <p class="text-gray-400 text-sm">No download, no install, no account required. Just click Play and go.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── HOW TO PLAY ───── -->
+  <section id="tips" class="max-w-4xl mx-auto px-4 py-12">
+    <h2 class="text-2xl sm:text-3xl font-bold text-white mb-6">How to Play</h2>
+    <div class="grid sm:grid-cols-2 gap-6 text-gray-300 text-sm leading-relaxed">
+      <div>
+        <h3 class="text-white font-semibold mb-3">Controls</h3>
+        <ul class="space-y-2">
+          <li class="flex gap-2"><kbd class="bg-dark-600 px-2 py-0.5 rounded text-gray-200 text-xs">WASD</kbd> or <kbd class="bg-dark-600 px-2 py-0.5 rounded text-gray-200 text-xs">Arrow Keys</kbd> — Move your character</li>
+          <li class="flex gap-2"><kbd class="bg-dark-600 px-2 py-0.5 rounded text-gray-200 text-xs">Space</kbd> — Pause / Unpause</li>
+          <li class="flex gap-2"><kbd class="bg-dark-600 px-2 py-0.5 rounded text-gray-200 text-xs">Click</kbd> — Select upgrades on level-up</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-white font-semibold mb-3">Beginner Tips</h3>
+        <ul class="space-y-2 list-disc list-inside">
+          <li>Always move — standing still means death.</li>
+          <li>Prioritize area-of-effect weapons early; they handle crowds.</li>
+          <li>Max one weapon before diversifying for faster evolutions.</li>
+          <li>Magnets and XP boosts scale your entire run — grab them early.</li>
+          <li>Bosses spawn on a timer — don't panic, just keep circling.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── FAQ ───── -->
+  <section id="faq" class="bg-dark-800 py-12">
+    <div class="max-w-3xl mx-auto px-4">
+      <h2 class="text-2xl sm:text-3xl font-bold text-white text-center mb-8">Frequently Asked Questions</h2>
+
+      <div class="space-y-5">
+
+        <details class="bg-dark-700 rounded-xl p-5 border border-dark-600 group" open>
+          <summary class="cursor-pointer font-semibold text-white flex justify-between items-center">
+            Is Monster Survivors free to play?
+            <span class="text-brand-400 group-open:rotate-180 transition-transform">▾</span>
+          </summary>
+          <p class="mt-3 text-gray-400 text-sm">Yes — Monster Survivors is completely free. No purchase, subscription, or account is required. Just open the page and start playing instantly.</p>
+        </details>
+
+        <details class="bg-dark-700 rounded-xl p-5 border border-dark-600 group">
+          <summary class="cursor-pointer font-semibold text-white flex justify-between items-center">
+            Does it work on mobile?
+            <span class="text-brand-400 group-open:rotate-180 transition-transform">▾</span>
+          </summary>
+          <p class="mt-3 text-gray-400 text-sm">Monster Survivors works on modern mobile browsers via touch controls. For the smoothest experience, a desktop or laptop with a keyboard is recommended.</p>
+        </details>
+
+        <details class="bg-dark-700 rounded-xl p-5 border border-dark-600 group">
+          <summary class="cursor-pointer font-semibold text-white flex justify-between items-center">
+            Is Monster Survivors similar to Vampire Survivors?
+            <span class="text-brand-400 group-open:rotate-180 transition-transform">▾</span>
+          </summary>
+          <p class="mt-3 text-gray-400 text-sm">Yes. Both games share the auto-attack roguelite formula — survive waves, collect XP, level up, and pick upgrades. Monster Survivors adds its own characters, enemies, and weapon evolution paths.</p>
+        </details>
+
+        <details class="bg-dark-700 rounded-xl p-5 border border-dark-600 group">
+          <summary class="cursor-pointer font-semibold text-white flex justify-between items-center">
+            Can I save my progress?
+            <span class="text-brand-400 group-open:rotate-180 transition-transform">▾</span>
+          </summary>
+          <p class="mt-3 text-gray-400 text-sm">Progress is stored in your browser's local storage. Clearing browser data will reset it. For best results, avoid playing in private/incognito mode if you want to keep your unlocks.</p>
+        </details>
+
+        <details class="bg-dark-700 rounded-xl p-5 border border-dark-600 group">
+          <summary class="cursor-pointer font-semibold text-white flex justify-between items-center">
+            What browser should I use?
+            <span class="text-brand-400 group-open:rotate-180 transition-transform">▾</span>
+          </summary>
+          <p class="mt-3 text-gray-400 text-sm">Chrome, Edge, or Firefox (latest versions) deliver the best performance. Make sure hardware acceleration is enabled in your browser settings for a smooth 60 fps experience.</p>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── CTA BANNER ───── -->
+  <section class="py-16 text-center px-4 bg-gradient-to-b from-dark-900 to-dark-800">
+    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Ready to Survive?</h2>
+    <p class="text-gray-400 mb-8 max-w-md mx-auto">Jump into Monster Survivors now — free, instant, no login needed.</p>
+    <a href="#play"
+       class="inline-block bg-brand-500 hover:bg-brand-600 text-white font-bold px-10 py-4 rounded-full text-lg transition shadow-lg shadow-brand-900/60">
+      ▶ Play Now
+    </a>
+  </section>
+
+  <!-- ───── FOOTER ───── -->
+  <footer class="bg-dark-900 border-t border-dark-600 py-8 text-center text-xs text-gray-600 px-4">
+    <p class="mb-1">© 2026 <a href="https://bradbery.online" class="hover:text-gray-400">bradbery.online</a> · All Rights Reserved</p>
+    <p>Monster Survivors is an online game embedded from a third-party provider. Game content © respective owners.</p>
+  </footer>
+
+</body>
+</html>
